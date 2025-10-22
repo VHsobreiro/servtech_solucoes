@@ -4,9 +4,9 @@ import os
 
 REMEMBER_FILE = "remember_me.txt"
 
-# ------------------
+
 # Operações de Login
-# ------------------
+
 def check_login(username: str, password: str) -> bool:
     """
     Verifica credenciais de acesso usando a tabela de usuários.
@@ -30,9 +30,9 @@ def save_remember_me(user, pw):
     with open(REMEMBER_FILE, "w", encoding="utf-8") as f:
         f.write(f"{user};{pw}")
 
-# ------------------
+
 # Operações de Ordem
-# ------------------
+
 def upsert_order(cliente: str, descricao: str, preco_str: str, status: str):
     """
     Insere um novo registro de ordem de serviço com os dados informados.
