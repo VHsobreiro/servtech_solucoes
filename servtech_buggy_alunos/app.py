@@ -169,7 +169,7 @@ class OrdersFrame(ttk.Frame):
             self.tree.insert("", "end", values=r)
 
 # ----------------------------------
-# Aplicação principal
+# # Ajuste na aplicação principal do sistema
 # ----------------------------------
 class App(tk.Tk):
     def __init__(self):
